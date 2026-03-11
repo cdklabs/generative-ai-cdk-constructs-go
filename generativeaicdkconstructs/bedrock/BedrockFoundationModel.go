@@ -280,6 +280,50 @@ func BedrockFoundationModel_AMAZON_NOVA_PRO_V1() BedrockFoundationModel {
 	return returns
 }
 
+func BedrockFoundationModel_AMAZON_NOVA2_MULTIMODAL_V1_1024() BedrockFoundationModel {
+	_init_.Initialize()
+	var returns BedrockFoundationModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.bedrock.BedrockFoundationModel",
+		"AMAZON_NOVA2_MULTIMODAL_V1_1024",
+		&returns,
+	)
+	return returns
+}
+
+func BedrockFoundationModel_AMAZON_NOVA2_MULTIMODAL_V1_256() BedrockFoundationModel {
+	_init_.Initialize()
+	var returns BedrockFoundationModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.bedrock.BedrockFoundationModel",
+		"AMAZON_NOVA2_MULTIMODAL_V1_256",
+		&returns,
+	)
+	return returns
+}
+
+func BedrockFoundationModel_AMAZON_NOVA2_MULTIMODAL_V1_3072() BedrockFoundationModel {
+	_init_.Initialize()
+	var returns BedrockFoundationModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.bedrock.BedrockFoundationModel",
+		"AMAZON_NOVA2_MULTIMODAL_V1_3072",
+		&returns,
+	)
+	return returns
+}
+
+func BedrockFoundationModel_AMAZON_NOVA2_MULTIMODAL_V1_384() BedrockFoundationModel {
+	_init_.Initialize()
+	var returns BedrockFoundationModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.bedrock.BedrockFoundationModel",
+		"AMAZON_NOVA2_MULTIMODAL_V1_384",
+		&returns,
+	)
+	return returns
+}
+
 func BedrockFoundationModel_AMAZON_TITAN_PREMIER_V1_0() BedrockFoundationModel {
 	_init_.Initialize()
 	var returns BedrockFoundationModel
