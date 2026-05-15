@@ -6103,6 +6103,17 @@ func JumpStartModel_HUGGINGFACE_LLM_AHXT_LITELLAMA_460M_1T_1_1_20() JumpStartMod
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_AHXT_LITELLAMA_460M_1T_1_1_21() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_AHXT_LITELLAMA_460M_1T_1_1_21",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_AHXT_LITELLAMA_460M_1T_1_1_3() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -6351,6 +6362,17 @@ func JumpStartModel_HUGGINGFACE_LLM_AI_FOREVER_MGPT_1_3_14() JumpStartModel {
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_AI_FOREVER_MGPT_1_3_14",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_AI_FOREVER_MGPT_1_3_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_AI_FOREVER_MGPT_1_3_15",
 		&returns,
 	)
 	return returns
@@ -6895,6 +6917,17 @@ func JumpStartModel_HUGGINGFACE_LLM_AMAZON_FALCONLITE2_1_2_2() JumpStartModel {
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_AMAZON_FALCONLITE2_1_2_20() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_AMAZON_FALCONLITE2_1_2_20",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_AMAZON_FALCONLITE2_1_2_3() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -7159,6 +7192,17 @@ func JumpStartModel_HUGGINGFACE_LLM_AMAZON_MISTRALLITE_1_3_2() JumpStartModel {
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_AMAZON_MISTRALLITE_1_3_20() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_AMAZON_MISTRALLITE_1_3_20",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_AMAZON_MISTRALLITE_1_3_3() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -7401,6 +7445,17 @@ func JumpStartModel_HUGGINGFACE_LLM_AYA_101_1_1_2() JumpStartModel {
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_AYA_101_1_1_20() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_AYA_101_1_1_20",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_AYA_101_1_1_3() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -7638,6 +7693,17 @@ func JumpStartModel_HUGGINGFACE_LLM_BERKELEY_NEST_STARLING_LM_7B_ALPHA_1_2_14() 
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_BERKELEY_NEST_STARLING_LM_7B_ALPHA_1_2_14",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_BERKELEY_NEST_STARLING_LM_7B_ALPHA_1_2_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_BERKELEY_NEST_STARLING_LM_7B_ALPHA_1_2_15",
 		&returns,
 	)
 	return returns
@@ -7979,6 +8045,17 @@ func JumpStartModel_HUGGINGFACE_LLM_CALM2_7B_CHAT_BF16_1_4_14() JumpStartModel {
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_CALM2_7B_CHAT_BF16_1_4_14",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_CALM2_7B_CHAT_BF16_1_4_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_CALM2_7B_CHAT_BF16_1_4_15",
 		&returns,
 	)
 	return returns
@@ -9425,6 +9502,17 @@ func JumpStartModel_HUGGINGFACE_LLM_ELEUTHERAI_PYTHIA_160M_DEDUPED_1_2_14() Jump
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_ELEUTHERAI_PYTHIA_160M_DEDUPED_1_2_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_ELEUTHERAI_PYTHIA_160M_DEDUPED_1_2_15",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_ELEUTHERAI_PYTHIA_160M_DEDUPED_1_2_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -9673,6 +9761,17 @@ func JumpStartModel_HUGGINGFACE_LLM_ELEUTHERAI_PYTHIA_70M_DEDUPED_1_2_14() JumpS
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_ELEUTHERAI_PYTHIA_70M_DEDUPED_1_2_14",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_ELEUTHERAI_PYTHIA_70M_DEDUPED_1_2_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_ELEUTHERAI_PYTHIA_70M_DEDUPED_1_2_15",
 		&returns,
 	)
 	return returns
@@ -10426,6 +10525,17 @@ func JumpStartModel_HUGGINGFACE_LLM_ELYZA_JAPANESE_LLAMA_2_7B_CHAT_BF16_1_1_21()
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_ELYZA_JAPANESE_LLAMA_2_7B_CHAT_BF16_1_1_22() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_ELYZA_JAPANESE_LLAMA_2_7B_CHAT_BF16_1_1_22",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_ELYZA_JAPANESE_LLAMA_2_7B_CHAT_BF16_1_1_3() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -10674,6 +10784,17 @@ func JumpStartModel_HUGGINGFACE_LLM_ELYZA_JAPANESE_LLAMA_2_7B_FAST_CHAT_BF16_1_2
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_ELYZA_JAPANESE_LLAMA_2_7B_FAST_CHAT_BF16_1_2_14",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_ELYZA_JAPANESE_LLAMA_2_7B_FAST_CHAT_BF16_1_2_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_ELYZA_JAPANESE_LLAMA_2_7B_FAST_CHAT_BF16_1_2_15",
 		&returns,
 	)
 	return returns
@@ -10998,6 +11119,17 @@ func JumpStartModel_HUGGINGFACE_LLM_FALCON_180B_BF16_1_7_14() JumpStartModel {
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_FALCON_180B_BF16_1_7_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_FALCON_180B_BF16_1_7_15",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_FALCON_180B_BF16_1_7_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -11301,6 +11433,17 @@ func JumpStartModel_HUGGINGFACE_LLM_FALCON_180B_CHAT_BF16_1_6_14() JumpStartMode
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_FALCON_180B_CHAT_BF16_1_6_14",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_FALCON_180B_CHAT_BF16_1_6_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_FALCON_180B_CHAT_BF16_1_6_15",
 		&returns,
 	)
 	return returns
@@ -12615,6 +12758,17 @@ func JumpStartModel_HUGGINGFACE_LLM_FALCON_7B_BF16_4_1_21() JumpStartModel {
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_FALCON_7B_BF16_4_1_22() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_FALCON_7B_BF16_4_1_22",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_FALCON_7B_BF16_4_1_3() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -13110,6 +13264,17 @@ func JumpStartModel_HUGGINGFACE_LLM_FALCON_7B_INSTRUCT_BF16_4_6_14() JumpStartMo
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_FALCON_7B_INSTRUCT_BF16_4_6_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_FALCON_7B_INSTRUCT_BF16_4_6_15",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_FALCON_7B_INSTRUCT_BF16_4_6_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -13358,6 +13523,17 @@ func JumpStartModel_HUGGINGFACE_LLM_FALCON2_11B_1_2_15() JumpStartModel {
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_FALCON2_11B_1_2_15",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_FALCON2_11B_1_2_16() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_FALCON2_11B_1_2_16",
 		&returns,
 	)
 	return returns
@@ -13968,6 +14144,17 @@ func JumpStartModel_HUGGINGFACE_LLM_GEMMA_2_2B_1_0_18() JumpStartModel {
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_GEMMA_2_2B_1_0_19() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_GEMMA_2_2B_1_0_19",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_GEMMA_2_2B_1_0_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -14172,6 +14359,17 @@ func JumpStartModel_HUGGINGFACE_LLM_GEMMA_2_2B_INSTRUCT_1_0_18() JumpStartModel 
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_GEMMA_2_2B_INSTRUCT_1_0_18",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_GEMMA_2_2B_INSTRUCT_1_0_19() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_GEMMA_2_2B_INSTRUCT_1_0_19",
 		&returns,
 	)
 	return returns
@@ -14590,6 +14788,17 @@ func JumpStartModel_HUGGINGFACE_LLM_GEMMA_2_9B_INSTRUCT_1_1_15() JumpStartModel 
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_GEMMA_2_9B_INSTRUCT_1_1_15",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_GEMMA_2_9B_INSTRUCT_1_1_16() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_GEMMA_2_9B_INSTRUCT_1_1_16",
 		&returns,
 	)
 	return returns
@@ -16157,6 +16366,17 @@ func JumpStartModel_HUGGINGFACE_LLM_GRADIENTAI_LLAMA_3_8B_INSTRUCT_262K_1_1_14()
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_GRADIENTAI_LLAMA_3_8B_INSTRUCT_262K_1_1_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_GRADIENTAI_LLAMA_3_8B_INSTRUCT_262K_1_1_15",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_GRADIENTAI_LLAMA_3_8B_INSTRUCT_262K_1_1_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -16405,6 +16625,17 @@ func JumpStartModel_HUGGINGFACE_LLM_HUGGINGFACEH4_STARCHAT_ALPHA_1_1_20() JumpSt
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_HUGGINGFACEH4_STARCHAT_ALPHA_1_1_20",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_HUGGINGFACEH4_STARCHAT_ALPHA_1_1_21() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_HUGGINGFACEH4_STARCHAT_ALPHA_1_1_21",
 		&returns,
 	)
 	return returns
@@ -16916,6 +17147,17 @@ func JumpStartModel_HUGGINGFACE_LLM_HUGGINGFACEH4_ZEPHYR_7B_BETA_1_2_2() JumpSta
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_HUGGINGFACEH4_ZEPHYR_7B_BETA_1_2_20() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_HUGGINGFACEH4_ZEPHYR_7B_BETA_1_2_20",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_HUGGINGFACEH4_ZEPHYR_7B_BETA_1_2_3() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -17142,6 +17384,17 @@ func JumpStartModel_HUGGINGFACE_LLM_HUGGINGFACEH4_ZEPHYR_ORPO_141B_A35B_V01_1_1_
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_HUGGINGFACEH4_ZEPHYR_ORPO_141B_A35B_V01_1_1_14",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_HUGGINGFACEH4_ZEPHYR_ORPO_141B_A35B_V01_1_1_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_HUGGINGFACEH4_ZEPHYR_ORPO_141B_A35B_V01_1_1_15",
 		&returns,
 	)
 	return returns
@@ -17395,6 +17648,17 @@ func JumpStartModel_HUGGINGFACE_LLM_LLAMA_3_8B_INSTRUCT_GRADIENT_1_1_14() JumpSt
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_LLAMA_3_8B_INSTRUCT_GRADIENT_1_1_14",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_LLAMA_3_8B_INSTRUCT_GRADIENT_1_1_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_LLAMA_3_8B_INSTRUCT_GRADIENT_1_1_15",
 		&returns,
 	)
 	return returns
@@ -18484,6 +18748,17 @@ func JumpStartModel_HUGGINGFACE_LLM_MISTRAL_7B_OPENORCA_GPTQ_1_3_14() JumpStartM
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_MISTRAL_7B_OPENORCA_GPTQ_1_3_14",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_MISTRAL_7B_OPENORCA_GPTQ_1_3_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_MISTRAL_7B_OPENORCA_GPTQ_1_3_15",
 		&returns,
 	)
 	return returns
@@ -20084,6 +20359,39 @@ func JumpStartModel_HUGGINGFACE_LLM_NEXAAIDEV_OCTOPUS_V2_1_1_9() JumpStartModel 
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_NEXAAIDEV_OCTOPUS_V2_2_0_0() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_NEXAAIDEV_OCTOPUS_V2_2_0_0",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_NEXAAIDEV_OCTOPUS_V2_2_0_1() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_NEXAAIDEV_OCTOPUS_V2_2_0_1",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_NEXAAIDEV_OCTOPUS_V2_2_0_2() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_NEXAAIDEV_OCTOPUS_V2_2_0_2",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_NEXUSFLOW_STARLING_LM_7B_BETA_1_0_0() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -20233,6 +20541,28 @@ func JumpStartModel_HUGGINGFACE_LLM_NEXUSFLOW_STARLING_LM_7B_BETA_1_0_20() JumpS
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_NEXUSFLOW_STARLING_LM_7B_BETA_1_0_20",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_NEXUSFLOW_STARLING_LM_7B_BETA_1_0_21() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_NEXUSFLOW_STARLING_LM_7B_BETA_1_0_21",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_NEXUSFLOW_STARLING_LM_7B_BETA_1_0_22() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_NEXUSFLOW_STARLING_LM_7B_BETA_1_0_22",
 		&returns,
 	)
 	return returns
@@ -20475,6 +20805,28 @@ func JumpStartModel_HUGGINGFACE_LLM_NOUSRESEARCH_HERMES_2_PRO_LLAMA_3_8B_1_1_14(
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_NOUSRESEARCH_HERMES_2_PRO_LLAMA_3_8B_1_1_14",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_NOUSRESEARCH_HERMES_2_PRO_LLAMA_3_8B_1_1_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_NOUSRESEARCH_HERMES_2_PRO_LLAMA_3_8B_1_1_15",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_NOUSRESEARCH_HERMES_2_PRO_LLAMA_3_8B_1_1_16() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_NOUSRESEARCH_HERMES_2_PRO_LLAMA_3_8B_1_1_16",
 		&returns,
 	)
 	return returns
@@ -20733,6 +21085,17 @@ func JumpStartModel_HUGGINGFACE_LLM_NOUSRESEARCH_NOUS_HERMES_2_SOLAR_10_7B_1_2_1
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_NOUSRESEARCH_NOUS_HERMES_2_SOLAR_10_7B_1_2_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_NOUSRESEARCH_NOUS_HERMES_2_SOLAR_10_7B_1_2_15",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_NOUSRESEARCH_NOUS_HERMES_2_SOLAR_10_7B_1_2_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -20986,6 +21349,28 @@ func JumpStartModel_HUGGINGFACE_LLM_NVIDIA_LLAMA3_CHATQA_1_5_8B_1_0_21() JumpSta
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_NVIDIA_LLAMA3_CHATQA_1_5_8B_1_0_22() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_NVIDIA_LLAMA3_CHATQA_1_5_8B_1_0_22",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_NVIDIA_LLAMA3_CHATQA_1_5_8B_1_0_23() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_NVIDIA_LLAMA3_CHATQA_1_5_8B_1_0_23",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_NVIDIA_LLAMA3_CHATQA_1_5_8B_1_0_3() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -21223,6 +21608,17 @@ func JumpStartModel_HUGGINGFACE_LLM_OPENLM_RESEARCH_OPEN_LLAMA_7B_V2_1_2_14() Ju
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_OPENLM_RESEARCH_OPEN_LLAMA_7B_V2_1_2_14",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_OPENLM_RESEARCH_OPEN_LLAMA_7B_V2_1_2_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_OPENLM_RESEARCH_OPEN_LLAMA_7B_V2_1_2_15",
 		&returns,
 	)
 	return returns
@@ -21498,6 +21894,17 @@ func JumpStartModel_HUGGINGFACE_LLM_PHI_2_1_2_14() JumpStartModel {
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_PHI_2_1_2_14",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_PHI_2_1_2_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_PHI_2_1_2_15",
 		&returns,
 	)
 	return returns
@@ -21982,6 +22389,17 @@ func JumpStartModel_HUGGINGFACE_LLM_PHI_3_MINI_128K_INSTRUCT_1_3_14() JumpStartM
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_PHI_3_MINI_128K_INSTRUCT_1_3_14",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_PHI_3_MINI_128K_INSTRUCT_1_3_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_PHI_3_MINI_128K_INSTRUCT_1_3_15",
 		&returns,
 	)
 	return returns
@@ -22988,6 +23406,83 @@ func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_14B_INSTRUCT_1_20_2() JumpStartModel
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_14B_INSTRUCT_1_21_0() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWEN2_5_14B_INSTRUCT_1_21_0",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_14B_INSTRUCT_1_22_0() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWEN2_5_14B_INSTRUCT_1_22_0",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_14B_INSTRUCT_1_23_0() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWEN2_5_14B_INSTRUCT_1_23_0",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_14B_INSTRUCT_1_24_0() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWEN2_5_14B_INSTRUCT_1_24_0",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_14B_INSTRUCT_1_25_0() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWEN2_5_14B_INSTRUCT_1_25_0",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_14B_INSTRUCT_1_25_1() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWEN2_5_14B_INSTRUCT_1_25_1",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_14B_INSTRUCT_1_26_0() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWEN2_5_14B_INSTRUCT_1_26_0",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_14B_INSTRUCT_1_3_0() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -23604,6 +24099,28 @@ func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_27_2() JumpStartModel
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_28_0() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_28_0",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_29_0() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_29_0",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_3_0() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -23643,6 +24160,72 @@ func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_3_3() JumpStartModel 
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_3_3",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_30_0() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_30_0",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_31_0() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_31_0",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_32_0() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_32_0",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_33_0() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_33_0",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_33_1() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_33_1",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_34_0() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWEN2_5_32B_INSTRUCT_1_34_0",
 		&returns,
 	)
 	return returns
@@ -25133,6 +25716,17 @@ func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_CODER_32B_INSTRUCT_1_1_1() JumpStart
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_CODER_32B_INSTRUCT_1_1_2() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWEN2_5_CODER_32B_INSTRUCT_1_1_2",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_CODER_7B_INSTRUCT_1_0_0() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -25304,6 +25898,17 @@ func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_CODER_7B_INSTRUCT_1_1_1() JumpStartM
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_QWEN2_5_CODER_7B_INSTRUCT_1_1_1",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_QWEN2_5_CODER_7B_INSTRUCT_1_1_2() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWEN2_5_CODER_7B_INSTRUCT_1_1_2",
 		&returns,
 	)
 	return returns
@@ -25524,6 +26129,28 @@ func JumpStartModel_HUGGINGFACE_LLM_QWQ_32B_1_0_13() JumpStartModel {
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_QWQ_32B_1_0_13",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_QWQ_32B_1_0_14() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWQ_32B_1_0_14",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_QWQ_32B_1_0_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_QWQ_32B_1_0_15",
 		&returns,
 	)
 	return returns
@@ -25832,6 +26459,17 @@ func JumpStartModel_HUGGINGFACE_LLM_RINNA_3_6B_INSTRUCTION_PPO_BF16_2_1_20() Jum
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_RINNA_3_6B_INSTRUCTION_PPO_BF16_2_1_20",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_RINNA_3_6B_INSTRUCTION_PPO_BF16_2_1_21() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_RINNA_3_6B_INSTRUCTION_PPO_BF16_2_1_21",
 		&returns,
 	)
 	return returns
@@ -26530,6 +27168,17 @@ func JumpStartModel_HUGGINGFACE_LLM_SEALION_7B_INSTRUCT_1_0_20() JumpStartModel 
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_LLM_SEALION_7B_INSTRUCT_1_0_21() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_SEALION_7B_INSTRUCT_1_0_21",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_LLM_SEALION_7B_INSTRUCT_1_0_3() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -26756,6 +27405,17 @@ func JumpStartModel_HUGGINGFACE_LLM_SHENZHI_WANG_LLAMA3_8B_CHINESE_CHAT_1_0_20()
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_LLM_SHENZHI_WANG_LLAMA3_8B_CHINESE_CHAT_1_0_20",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_LLM_SHENZHI_WANG_LLAMA3_8B_CHINESE_CHAT_1_0_21() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_LLM_SHENZHI_WANG_LLAMA3_8B_CHINESE_CHAT_1_0_21",
 		&returns,
 	)
 	return returns
@@ -30160,6 +30820,17 @@ func JumpStartModel_HUGGINGFACE_NER_DISTILBERT_BASE_UNCASED_FINETUNED_CONLL03_EN
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_OD_MICROSOFT_TABLE_TRANSFORMER_DETECTION_1_0_0() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_OD_MICROSOFT_TABLE_TRANSFORMER_DETECTION_1_0_0",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_SENTENCESIMILARITY_ALL_MINILM_L6_V2_1_0_0() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -30617,6 +31288,17 @@ func JumpStartModel_HUGGINGFACE_SENTENCESIMILARITY_BGE_BASE_EN_2_1_2() JumpStart
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_SENTENCESIMILARITY_BGE_BASE_EN_2_1_2",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_SENTENCESIMILARITY_BGE_BASE_EN_2_1_20() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_SENTENCESIMILARITY_BGE_BASE_EN_2_1_20",
 		&returns,
 	)
 	return returns
@@ -31365,6 +32047,17 @@ func JumpStartModel_HUGGINGFACE_SENTENCESIMILARITY_BGE_LARGE_EN_V1_5_1_1_2() Jum
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_SENTENCESIMILARITY_BGE_LARGE_EN_V1_5_1_1_2",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_SENTENCESIMILARITY_BGE_LARGE_EN_V1_5_1_1_20() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_SENTENCESIMILARITY_BGE_LARGE_EN_V1_5_1_1_20",
 		&returns,
 	)
 	return returns
@@ -32641,6 +33334,17 @@ func JumpStartModel_HUGGINGFACE_SENTENCESIMILARITY_E5_BASE_V2_2_1_2() JumpStartM
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_SENTENCESIMILARITY_E5_BASE_V2_2_1_2",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_SENTENCESIMILARITY_E5_BASE_V2_2_1_20() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_SENTENCESIMILARITY_E5_BASE_V2_2_1_20",
 		&returns,
 	)
 	return returns
@@ -40115,6 +40819,28 @@ func JumpStartModel_HUGGINGFACE_SUMMARIZATION_BART_LARGE_CNN_SAMSUM_2_2_12() Jum
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_SUMMARIZATION_BART_LARGE_CNN_SAMSUM_2_2_13() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_SUMMARIZATION_BART_LARGE_CNN_SAMSUM_2_2_13",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_SUMMARIZATION_BART_LARGE_CNN_SAMSUM_2_2_14() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_SUMMARIZATION_BART_LARGE_CNN_SAMSUM_2_2_14",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_SUMMARIZATION_BART_LARGE_CNN_SAMSUM_2_2_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -40610,6 +41336,17 @@ func JumpStartModel_HUGGINGFACE_SUMMARIZATION_BERT_SMALL2BERT_SMALL_FINETUNED_CN
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_SUMMARIZATION_BERT_SMALL2BERT_SMALL_FINETUNED_CNN_DAILY_MAIL_SUMMARIZATION_2_1_13() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_SUMMARIZATION_BERT_SMALL2BERT_SMALL_FINETUNED_CNN_DAILY_MAIL_SUMMARIZATION_2_1_13",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_SUMMARIZATION_BERT_SMALL2BERT_SMALL_FINETUNED_CNN_DAILY_MAIL_SUMMARIZATION_2_1_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -40874,6 +41611,17 @@ func JumpStartModel_HUGGINGFACE_SUMMARIZATION_BIGBIRD_PEGASUS_LARGE_ARXIV_2_1_12
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_SUMMARIZATION_BIGBIRD_PEGASUS_LARGE_ARXIV_2_1_13() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_SUMMARIZATION_BIGBIRD_PEGASUS_LARGE_ARXIV_2_1_13",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_SUMMARIZATION_BIGBIRD_PEGASUS_LARGE_ARXIV_2_1_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -41133,6 +41881,17 @@ func JumpStartModel_HUGGINGFACE_SUMMARIZATION_BIGBIRD_PEGASUS_LARGE_PUBMED_2_1_1
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_SUMMARIZATION_BIGBIRD_PEGASUS_LARGE_PUBMED_2_1_12",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_SUMMARIZATION_BIGBIRD_PEGASUS_LARGE_PUBMED_2_1_13() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_SUMMARIZATION_BIGBIRD_PEGASUS_LARGE_PUBMED_2_1_13",
 		&returns,
 	)
 	return returns
@@ -41413,6 +42172,17 @@ func JumpStartModel_HUGGINGFACE_SUMMARIZATION_DISTILBART_CNN_12_6_2_2_12() JumpS
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_SUMMARIZATION_DISTILBART_CNN_12_6_2_2_13() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_SUMMARIZATION_DISTILBART_CNN_12_6_2_2_13",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_SUMMARIZATION_DISTILBART_CNN_12_6_2_2_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -41672,6 +42442,17 @@ func JumpStartModel_HUGGINGFACE_SUMMARIZATION_DISTILBART_CNN_6_6_2_1_18() JumpSt
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_SUMMARIZATION_DISTILBART_CNN_6_6_2_1_18",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_SUMMARIZATION_DISTILBART_CNN_6_6_2_1_19() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_SUMMARIZATION_DISTILBART_CNN_6_6_2_1_19",
 		&returns,
 	)
 	return returns
@@ -41947,6 +42728,17 @@ func JumpStartModel_HUGGINGFACE_SUMMARIZATION_DISTILBART_XSUM_1_1_2_2_12() JumpS
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_SUMMARIZATION_DISTILBART_XSUM_1_1_2_2_12",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_SUMMARIZATION_DISTILBART_XSUM_1_1_2_2_13() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_SUMMARIZATION_DISTILBART_XSUM_1_1_2_2_13",
 		&returns,
 	)
 	return returns
@@ -44856,6 +45648,17 @@ func JumpStartModel_HUGGINGFACE_TC_MODELS_3_0_11() JumpStartModel {
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_TC_MODELS_3_0_12() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TC_MODELS_3_0_12",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_TC_MODELS_3_0_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -47727,6 +48530,17 @@ func JumpStartModel_HUGGINGFACE_TEXT2TEXT_FLAN_T5_BASE_SAMSUM_2_3_14() JumpStart
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_TEXT2TEXT_FLAN_T5_BASE_SAMSUM_2_3_15() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TEXT2TEXT_FLAN_T5_BASE_SAMSUM_2_3_15",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_TEXT2TEXT_FLAN_T5_BASE_SAMSUM_2_3_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -50158,6 +50972,17 @@ func JumpStartModel_HUGGINGFACE_TEXTGENERATION_BLOOM_1B1_2_4_1() JumpStartModel 
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_TEXTGENERATION_BLOOM_1B1_2_4_2() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TEXTGENERATION_BLOOM_1B1_2_4_2",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_TEXTGENERATION_BLOOMZ_1B7_1_0_0() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -50477,6 +51302,17 @@ func JumpStartModel_HUGGINGFACE_TEXTGENERATION_BLOOMZ_1B7_2_4_1() JumpStartModel
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_TEXTGENERATION_BLOOMZ_1B7_2_4_2() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TEXTGENERATION_BLOOMZ_1B7_2_4_2",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_TEXTGENERATION_DISTILGPT2_1_0_0() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -50758,6 +51594,17 @@ func JumpStartModel_HUGGINGFACE_TEXTGENERATION_DISTILGPT2_3_0_13() JumpStartMode
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_TEXTGENERATION_DISTILGPT2_3_0_13",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_TEXTGENERATION_DISTILGPT2_3_0_14() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TEXTGENERATION_DISTILGPT2_3_0_14",
 		&returns,
 	)
 	return returns
@@ -51434,6 +52281,17 @@ func JumpStartModel_HUGGINGFACE_TEXTGENERATION_DOLLY_V2_3B_BF16_2_4_1() JumpStar
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_TEXTGENERATION_DOLLY_V2_3B_BF16_2_4_2() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TEXTGENERATION_DOLLY_V2_3B_BF16_2_4_2",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_TEXTGENERATION_FALCON_40B_BF16_1_0_0() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -51847,6 +52705,17 @@ func JumpStartModel_HUGGINGFACE_TEXTGENERATION_GPT2_3_1_1() JumpStartModel {
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_TEXTGENERATION_GPT2_3_1_1",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_TEXTGENERATION_GPT2_3_1_2() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TEXTGENERATION_GPT2_3_1_2",
 		&returns,
 	)
 	return returns
@@ -52287,6 +53156,17 @@ func JumpStartModel_HUGGINGFACE_TEXTGENERATION1_BLOOM_3B_3_4_1() JumpStartModel 
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_TEXTGENERATION1_BLOOM_3B_3_4_1",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_TEXTGENERATION1_BLOOM_3B_3_4_2() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TEXTGENERATION1_BLOOM_3B_3_4_2",
 		&returns,
 	)
 	return returns
@@ -53013,6 +53893,17 @@ func JumpStartModel_HUGGINGFACE_TEXTGENERATION1_BLOOMZ_176B_FP16_2_3_1() JumpSta
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_TEXTGENERATION1_BLOOMZ_176B_FP16_2_3_1",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_TEXTGENERATION1_BLOOMZ_176B_FP16_2_3_2() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TEXTGENERATION1_BLOOMZ_176B_FP16_2_3_2",
 		&returns,
 	)
 	return returns
@@ -55334,6 +56225,17 @@ func JumpStartModel_HUGGINGFACE_TEXTGENERATION1_REDPAJAMA_INCITE_CHAT_3B_V1_FP16
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_TEXTGENERATION1_REDPAJAMA_INCITE_CHAT_3B_V1_FP16_3_1_21",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_TEXTGENERATION1_REDPAJAMA_INCITE_CHAT_3B_V1_FP16_3_1_22() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TEXTGENERATION1_REDPAJAMA_INCITE_CHAT_3B_V1_FP16_3_1_22",
 		&returns,
 	)
 	return returns
@@ -58716,6 +59618,17 @@ func JumpStartModel_HUGGINGFACE_TXT2IMG_BINGSU_MY_KOREAN_STABLE_DIFFUSION_V1_5_2
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_TXT2IMG_BINGSU_MY_KOREAN_STABLE_DIFFUSION_V1_5_2_0_19() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TXT2IMG_BINGSU_MY_KOREAN_STABLE_DIFFUSION_V1_5_2_0_19",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_TXT2IMG_BINGSU_MY_KOREAN_STABLE_DIFFUSION_V1_5_2_0_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -59255,6 +60168,17 @@ func JumpStartModel_HUGGINGFACE_TXT2IMG_FICTIVERSE_STABLE_DIFFUSION_BALLOONART_M
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_TXT2IMG_FICTIVERSE_STABLE_DIFFUSION_BALLOONART_MODEL_2_0_19() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TXT2IMG_FICTIVERSE_STABLE_DIFFUSION_BALLOONART_MODEL_2_0_19",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_TXT2IMG_FICTIVERSE_STABLE_DIFFUSION_BALLOONART_MODEL_2_0_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -59695,6 +60619,17 @@ func JumpStartModel_HUGGINGFACE_TXT2IMG_FICTIVERSE_STABLE_DIFFUSION_MICROSCOPIC_
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_TXT2IMG_FICTIVERSE_STABLE_DIFFUSION_MICROSCOPIC_MODEL_2_0_19() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TXT2IMG_FICTIVERSE_STABLE_DIFFUSION_MICROSCOPIC_MODEL_2_0_19",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_TXT2IMG_FICTIVERSE_STABLE_DIFFUSION_MICROSCOPIC_MODEL_2_0_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -59926,6 +60861,17 @@ func JumpStartModel_HUGGINGFACE_TXT2IMG_FICTIVERSE_STABLE_DIFFUSION_PAPERCUT_MOD
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_TXT2IMG_FICTIVERSE_STABLE_DIFFUSION_PAPERCUT_MODEL_2_0_19() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TXT2IMG_FICTIVERSE_STABLE_DIFFUSION_PAPERCUT_MODEL_2_0_19",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_TXT2IMG_FICTIVERSE_STABLE_DIFFUSION_PAPERCUT_MODEL_2_0_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -60152,6 +61098,17 @@ func JumpStartModel_HUGGINGFACE_TXT2IMG_FICTIVERSE_STABLE_DIFFUSION_VOXELART_MOD
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_TXT2IMG_FICTIVERSE_STABLE_DIFFUSION_VOXELART_MODEL_2_0_18",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_TXT2IMG_FICTIVERSE_STABLE_DIFFUSION_VOXELART_MODEL_2_0_19() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TXT2IMG_FICTIVERSE_STABLE_DIFFUSION_VOXELART_MODEL_2_0_19",
 		&returns,
 	)
 	return returns
@@ -60806,6 +61763,17 @@ func JumpStartModel_HUGGINGFACE_TXT2IMG_IDEA_CCNL_TAIYI_STABLE_DIFFUSION_1B_CHIN
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_TXT2IMG_IDEA_CCNL_TAIYI_STABLE_DIFFUSION_1B_CHINESE_EN_V0_1_2_0_19() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TXT2IMG_IDEA_CCNL_TAIYI_STABLE_DIFFUSION_1B_CHINESE_EN_V0_1_2_0_19",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_TXT2IMG_IDEA_CCNL_TAIYI_STABLE_DIFFUSION_1B_CHINESE_EN_V0_1_2_0_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -61037,6 +62005,17 @@ func JumpStartModel_HUGGINGFACE_TXT2IMG_IDEA_CCNL_TAIYI_STABLE_DIFFUSION_1B_CHIN
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_TXT2IMG_IDEA_CCNL_TAIYI_STABLE_DIFFUSION_1B_CHINESE_V0_1_2_0_19() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TXT2IMG_IDEA_CCNL_TAIYI_STABLE_DIFFUSION_1B_CHINESE_V0_1_2_0_19",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_TXT2IMG_IDEA_CCNL_TAIYI_STABLE_DIFFUSION_1B_CHINESE_V0_1_2_0_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -61263,6 +62242,17 @@ func JumpStartModel_HUGGINGFACE_TXT2IMG_LANGBOAT_GUOHUA_DIFFUSION_2_0_18() JumpS
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_TXT2IMG_LANGBOAT_GUOHUA_DIFFUSION_2_0_18",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_TXT2IMG_LANGBOAT_GUOHUA_DIFFUSION_2_0_19() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TXT2IMG_LANGBOAT_GUOHUA_DIFFUSION_2_0_19",
 		&returns,
 	)
 	return returns
@@ -62346,6 +63336,17 @@ func JumpStartModel_HUGGINGFACE_TXT2IMGNEURON_STABILITYAI_STABLE_DIFFUSION_V2_1_
 	return returns
 }
 
+func JumpStartModel_HUGGINGFACE_TXT2IMGNEURON_STABILITYAI_STABLE_DIFFUSION_V2_1_1_1_14() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TXT2IMGNEURON_STABILITYAI_STABLE_DIFFUSION_V2_1_1_1_14",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_HUGGINGFACE_TXT2IMGNEURON_STABILITYAI_STABLE_DIFFUSION_V2_1_1_1_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -62484,6 +63485,17 @@ func JumpStartModel_HUGGINGFACE_TXT2IMGNEURON_STABILITYAI_STABLE_DIFFUSION_XL_BA
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"HUGGINGFACE_TXT2IMGNEURON_STABILITYAI_STABLE_DIFFUSION_XL_BASE_1_0_1_1_13",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_HUGGINGFACE_TXT2IMGNEURON_STABILITYAI_STABLE_DIFFUSION_XL_BASE_1_0_1_1_14() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"HUGGINGFACE_TXT2IMGNEURON_STABILITYAI_STABLE_DIFFUSION_XL_BASE_1_0_1_1_14",
 		&returns,
 	)
 	return returns
@@ -68550,6 +69562,17 @@ func JumpStartModel_META_TEXTGENERATION_LLAMA_2_13B_4_26_0() JumpStartModel {
 	return returns
 }
 
+func JumpStartModel_META_TEXTGENERATION_LLAMA_2_13B_4_27_0() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"META_TEXTGENERATION_LLAMA_2_13B_4_27_0",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_META_TEXTGENERATION_LLAMA_2_13B_4_3_0() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -70228,6 +71251,17 @@ func JumpStartModel_META_TEXTGENERATION_LLAMA_2_70B_F_4_25_0() JumpStartModel {
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"META_TEXTGENERATION_LLAMA_2_70B_F_4_25_0",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_META_TEXTGENERATION_LLAMA_2_70B_F_4_26_0() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"META_TEXTGENERATION_LLAMA_2_70B_F_4_26_0",
 		&returns,
 	)
 	return returns
@@ -75062,6 +76096,17 @@ func JumpStartModel_META_TEXTGENERATION_LLAMA_CODELLAMA_13B_PYTHON_3_25_0() Jump
 	return returns
 }
 
+func JumpStartModel_META_TEXTGENERATION_LLAMA_CODELLAMA_13B_PYTHON_3_26_0() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"META_TEXTGENERATION_LLAMA_CODELLAMA_13B_PYTHON_3_26_0",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_META_TEXTGENERATION_LLAMA_CODELLAMA_13B_PYTHON_3_3_0() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -79407,6 +80452,17 @@ func JumpStartModel_META_TEXTGENERATION_LLAMA_GUARD_7B_1_2_21() JumpStartModel {
 	return returns
 }
 
+func JumpStartModel_META_TEXTGENERATION_LLAMA_GUARD_7B_1_2_22() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"META_TEXTGENERATION_LLAMA_GUARD_7B_1_2_22",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_META_TEXTGENERATION_LLAMA_GUARD_7B_1_2_3() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -81717,6 +82773,17 @@ func JumpStartModel_MODEL_DEPTH2IMG_STABLE_DIFFUSION_2_DEPTH_FP16_2_0_16() JumpS
 	return returns
 }
 
+func JumpStartModel_MODEL_DEPTH2IMG_STABLE_DIFFUSION_2_DEPTH_FP16_2_0_17() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"MODEL_DEPTH2IMG_STABLE_DIFFUSION_2_DEPTH_FP16_2_0_17",
+		&returns,
+	)
+	return returns
+}
+
 func JumpStartModel_MODEL_DEPTH2IMG_STABLE_DIFFUSION_2_DEPTH_FP16_2_0_2() JumpStartModel {
 	_init_.Initialize()
 	var returns JumpStartModel
@@ -82460,6 +83527,17 @@ func JumpStartModel_MODEL_DEPTH2IMG_STABLE_DIFFUSION_V2_1_CONTROLNET_FP16_2_0_16
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
 		"MODEL_DEPTH2IMG_STABLE_DIFFUSION_V2_1_CONTROLNET_FP16_2_0_16",
+		&returns,
+	)
+	return returns
+}
+
+func JumpStartModel_MODEL_DEPTH2IMG_STABLE_DIFFUSION_V2_1_CONTROLNET_FP16_2_0_17() JumpStartModel {
+	_init_.Initialize()
+	var returns JumpStartModel
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.JumpStartModel",
+		"MODEL_DEPTH2IMG_STABLE_DIFFUSION_V2_1_CONTROLNET_FP16_2_0_17",
 		&returns,
 	)
 	return returns
