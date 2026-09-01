@@ -4,6 +4,10 @@ package s3vectors
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VectorIndexBase) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (v *jsiiProxy_VectorIndexBase) validateApplyRemovalPolicyParameters(policy awscdk.RemovalPolicy) error {
 	return nil
 }

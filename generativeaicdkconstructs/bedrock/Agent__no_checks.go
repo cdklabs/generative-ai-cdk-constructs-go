@@ -20,6 +20,10 @@ func (a *jsiiProxy_Agent) validateAddKnowledgeBaseParameters(knowledgeBase IKnow
 	return nil
 }
 
+func (a *jsiiProxy_Agent) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (a *jsiiProxy_Agent) validateApplyRemovalPolicyParameters(policy awscdk.RemovalPolicy) error {
 	return nil
 }

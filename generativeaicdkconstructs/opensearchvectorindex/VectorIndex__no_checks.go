@@ -4,6 +4,10 @@ package opensearchvectorindex
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (v *jsiiProxy_VectorIndex) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (v *jsiiProxy_VectorIndex) validateApplyRemovalPolicyParameters(policy awscdk.RemovalPolicy) error {
 	return nil
 }

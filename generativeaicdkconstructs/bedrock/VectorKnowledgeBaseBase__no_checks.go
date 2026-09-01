@@ -28,6 +28,10 @@ func (v *jsiiProxy_VectorKnowledgeBaseBase) validateAddWebCrawlerDataSourceParam
 	return nil
 }
 
+func (v *jsiiProxy_VectorKnowledgeBaseBase) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (v *jsiiProxy_VectorKnowledgeBaseBase) validateApplyRemovalPolicyParameters(policy awscdk.RemovalPolicy) error {
 	return nil
 }

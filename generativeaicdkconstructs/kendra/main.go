@@ -39,6 +39,7 @@ func init() {
 		"@cdklabs/generative-ai-cdk-constructs.kendra.KendraGenAiIndex",
 		reflect.TypeOf((*KendraGenAiIndex)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyCrossStackReferenceStrength", GoMethod: "ApplyCrossStackReferenceStrength"},
 			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
 			_jsii_.MemberProperty{JsiiProperty: "documentCapacityUnits", GoGetter: "DocumentCapacityUnits"},
 			_jsii_.MemberProperty{JsiiProperty: "edition", GoGetter: "Edition"},
@@ -72,6 +73,7 @@ func init() {
 		"@cdklabs/generative-ai-cdk-constructs.kendra.KendraGenAiIndexBase",
 		reflect.TypeOf((*KendraGenAiIndexBase)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "applyCrossStackReferenceStrength", GoMethod: "ApplyCrossStackReferenceStrength"},
 			_jsii_.MemberMethod{JsiiMethod: "applyRemovalPolicy", GoMethod: "ApplyRemovalPolicy"},
 			_jsii_.MemberProperty{JsiiProperty: "env", GoGetter: "Env"},
 			_jsii_.MemberMethod{JsiiMethod: "generatePhysicalName", GoMethod: "GeneratePhysicalName"},

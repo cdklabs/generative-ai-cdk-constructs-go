@@ -4,6 +4,10 @@ package bedrock
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KendraKnowledgeBaseBase) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (k *jsiiProxy_KendraKnowledgeBaseBase) validateApplyRemovalPolicyParameters(policy awscdk.RemovalPolicy) error {
 	return nil
 }

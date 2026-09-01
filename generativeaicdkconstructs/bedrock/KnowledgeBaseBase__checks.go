@@ -12,6 +12,14 @@ import (
 	"github.com/aws/constructs-go/constructs/v10"
 )
 
+func (k *jsiiProxy_KnowledgeBaseBase) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	if strength == "" {
+		return fmt.Errorf("parameter strength is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (k *jsiiProxy_KnowledgeBaseBase) validateApplyRemovalPolicyParameters(policy awscdk.RemovalPolicy) error {
 	if policy == "" {
 		return fmt.Errorf("parameter policy is required, but nil was provided")

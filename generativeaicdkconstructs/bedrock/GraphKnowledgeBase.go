@@ -116,6 +116,15 @@ type GraphKnowledgeBase interface {
 	// Add a web crawler data source to the knowledge base.
 	// Experimental.
 	AddWebCrawlerDataSource(props *WebCrawlerDataSourceAssociationProps) WebCrawlerDataSource
+	// Override the cross-stack reference strength for this resource.
+	//
+	// When set, any cross-stack reference to this resource will use the specified
+	// mechanism instead of the global default determined by the
+	// `@aws-cdk/core:defaultCrossStackReferences` context key. This is useful for
+	// selectively weakening specific references to avoid the "deadly embrace" problem
+	// without changing the app-wide default.
+	// Experimental.
+	ApplyCrossStackReferenceStrength(strength awscdk.ReferenceStrength)
 	// Apply the given removal policy to this resource.
 	//
 	// The Removal Policy controls what happens to this resource when it stops
@@ -557,6 +566,17 @@ func (g *jsiiProxy_GraphKnowledgeBase) AddWebCrawlerDataSource(props *WebCrawler
 	)
 
 	return returns
+}
+
+func (g *jsiiProxy_GraphKnowledgeBase) ApplyCrossStackReferenceStrength(strength awscdk.ReferenceStrength) {
+	if err := g.validateApplyCrossStackReferenceStrengthParameters(strength); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"applyCrossStackReferenceStrength",
+		[]interface{}{strength},
+	)
 }
 
 func (g *jsiiProxy_GraphKnowledgeBase) ApplyRemovalPolicy(policy awscdk.RemovalPolicy) {

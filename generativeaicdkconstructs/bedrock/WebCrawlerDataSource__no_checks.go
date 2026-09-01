@@ -4,6 +4,10 @@ package bedrock
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WebCrawlerDataSource) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (w *jsiiProxy_WebCrawlerDataSource) validateApplyRemovalPolicyParameters(policy awscdk.RemovalPolicy) error {
 	return nil
 }

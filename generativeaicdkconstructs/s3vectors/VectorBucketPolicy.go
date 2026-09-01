@@ -55,6 +55,15 @@ type VectorBucketPolicy interface {
 	// A reference to a VectorBucketPolicy resource.
 	// Experimental.
 	VectorBucketPolicyRef() *interfacesawss3vectors.VectorBucketPolicyReference
+	// Override the cross-stack reference strength for this resource.
+	//
+	// When set, any cross-stack reference to this resource will use the specified
+	// mechanism instead of the global default determined by the
+	// `@aws-cdk/core:defaultCrossStackReferences` context key. This is useful for
+	// selectively weakening specific references to avoid the "deadly embrace" problem
+	// without changing the app-wide default.
+	// Experimental.
+	ApplyCrossStackReferenceStrength(strength awscdk.ReferenceStrength)
 	// Sets the removal policy for the VectorBucketPolicy.
 	// Experimental.
 	ApplyRemovalPolicy(policy awscdk.RemovalPolicy)
@@ -288,6 +297,17 @@ func VectorBucketPolicy_IsResource(construct constructs.IConstruct) *bool {
 	)
 
 	return returns
+}
+
+func (v *jsiiProxy_VectorBucketPolicy) ApplyCrossStackReferenceStrength(strength awscdk.ReferenceStrength) {
+	if err := v.validateApplyCrossStackReferenceStrengthParameters(strength); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		v,
+		"applyCrossStackReferenceStrength",
+		[]interface{}{strength},
+	)
 }
 
 func (v *jsiiProxy_VectorBucketPolicy) ApplyRemovalPolicy(policy awscdk.RemovalPolicy) {

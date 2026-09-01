@@ -66,6 +66,15 @@ type KnowledgeBaseBase interface {
 	// The type of knowledge base.
 	// Experimental.
 	Type() KnowledgeBaseType
+	// Override the cross-stack reference strength for this resource.
+	//
+	// When set, any cross-stack reference to this resource will use the specified
+	// mechanism instead of the global default determined by the
+	// `@aws-cdk/core:defaultCrossStackReferences` context key. This is useful for
+	// selectively weakening specific references to avoid the "deadly embrace" problem
+	// without changing the app-wide default.
+	// Experimental.
+	ApplyCrossStackReferenceStrength(strength awscdk.ReferenceStrength)
 	// Apply the given removal policy to this resource.
 	//
 	// The Removal Policy controls what happens to this resource when it stops
@@ -315,6 +324,17 @@ func KnowledgeBaseBase_IsResource(construct constructs.IConstruct) *bool {
 	)
 
 	return returns
+}
+
+func (k *jsiiProxy_KnowledgeBaseBase) ApplyCrossStackReferenceStrength(strength awscdk.ReferenceStrength) {
+	if err := k.validateApplyCrossStackReferenceStrengthParameters(strength); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		k,
+		"applyCrossStackReferenceStrength",
+		[]interface{}{strength},
+	)
 }
 
 func (k *jsiiProxy_KnowledgeBaseBase) ApplyRemovalPolicy(policy awscdk.RemovalPolicy) {

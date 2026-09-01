@@ -8,6 +8,10 @@ func (v *jsiiProxy_VectorBucketBase) validateAddToResourcePolicyParameters(permi
 	return nil
 }
 
+func (v *jsiiProxy_VectorBucketBase) validateApplyCrossStackReferenceStrengthParameters(strength awscdk.ReferenceStrength) error {
+	return nil
+}
+
 func (v *jsiiProxy_VectorBucketBase) validateApplyRemovalPolicyParameters(policy awscdk.RemovalPolicy) error {
 	return nil
 }
