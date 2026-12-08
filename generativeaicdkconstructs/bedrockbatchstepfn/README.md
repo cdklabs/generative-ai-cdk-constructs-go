@@ -64,11 +64,11 @@ batchPolicy := iam.NewManagedPolicy(this, jsii.String("BatchPolicy"), &ManagedPo
 batchPolicy.AddStatements(
 iam.NewPolicyStatement(&PolicyStatementProps{
 	Sid: jsii.String("Inference"),
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("bedrock:InvokeModel"),
 		jsii.String("bedrock:CreateModelInvocationJob"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		fmt.Sprintf("arn:aws:bedrock:%v::foundation-model/*", this.Region),
 	},
 }))

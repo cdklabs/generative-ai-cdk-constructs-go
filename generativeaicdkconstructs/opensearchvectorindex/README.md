@@ -46,7 +46,7 @@ opensearch_vectorindex.NewVectorIndex(this, jsii.String("VectorIndex"), &VectorI
 	VectorDimensions: jsii.Number(1536),
 	Precision: jsii.String("float"),
 	DistanceType: jsii.String("l2"),
-	Mappings: []MetadataManagementFieldProps{
+	Mappings: &[]MetadataManagementFieldProps{
 		&MetadataManagementFieldProps{
 			MappingField: jsii.String("AMAZON_BEDROCK_TEXT_CHUNK"),
 			DataType: jsii.String("text"),
@@ -59,11 +59,11 @@ opensearch_vectorindex.NewVectorIndex(this, jsii.String("VectorIndex"), &VectorI
 		},
 	},
 	Analyzer: &Analyzer{
-		CharacterFilters: []iCU_NORMALIZER{
+		CharacterFilters: &[]iCU_NORMALIZER{
 			opensearchserverless.CharacterFilterType_*iCU_NORMALIZER,
 		},
 		Tokenizer: opensearchserverless.TokenizerType_KUROMOJI_TOKENIZER,
-		TokenFilters: []TokenFilterType{
+		TokenFilters: &[]TokenFilterType{
 			opensearchserverless.TokenFilterType_KUROMOJI_BASEFORM,
 			opensearchserverless.TokenFilterType_JA_STOP,
 		},

@@ -111,14 +111,14 @@ A bucket policy will be automatically created for the bucket upon the first call
 vectorBucket := s3vectors.NewVectorBucket(this, jsii.String("MyVectorBucket"))
 result := vectorBucket.AddToResourcePolicy(
 iam.NewPolicyStatement(&PolicyStatementProps{
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3vectors:GetVectorBucket"),
 		jsii.String("s3vectors:ListIndexes"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		vectorBucket.VectorBucketArn,
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAccountRootPrincipal(),
 	},
 }))
@@ -241,7 +241,6 @@ var someOtherConstruct interface{}
 // In Stack A
 vectorBucket := s3vectors.NewVectorBucket(this, jsii.String("MyVectorBucket"))
 // Pass the bucket reference
-// Pass the bucket reference
 NewSomeOtherConstruct(stackB, jsii.String("OtherConstruct"), map[string]VectorBucket{
 	"bucket": vectorBucket,
 })
@@ -330,7 +329,7 @@ vectorBucket := s3vectors.NewVectorBucket(this, jsii.String("MyVectorBucket"))
 vectorIndex := s3vectors.NewVectorIndex(this, jsii.String("MyVectorIndex"), &VectorIndexProps{
 	VectorBucket: vectorBucket,
 	Dimension: jsii.Number(128),
-	NonFilterableMetadataKeys: []*string{
+	NonFilterableMetadataKeys: &[]*string{
 		jsii.String("originalText"),
 		jsii.String("sourceUrl"),
 		jsii.String("timestamp"),
@@ -470,14 +469,14 @@ policy := s3vectors.NewVectorBucketPolicy(this, jsii.String("MyBucketPolicy"), &
 policy.Document.AddStatements(
 iam.NewPolicyStatement(&PolicyStatementProps{
 	Effect: iam.Effect_ALLOW,
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3vectors:GetVectorBucket"),
 		jsii.String("s3vectors:ListIndexes"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		vectorBucket.VectorBucketArn,
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAccountRootPrincipal(),
 	},
 }))
@@ -490,16 +489,16 @@ You can provide a complete policy document when creating the policy:
 ```go
 vectorBucket := s3vectors.NewVectorBucket(this, jsii.String("MyVectorBucket"))
 policyDoc := iam.NewPolicyDocument(&PolicyDocumentProps{
-	Statements: []PolicyStatement{
+	Statements: &[]PolicyStatement{
 		iam.NewPolicyStatement(&PolicyStatementProps{
 			Effect: iam.Effect_ALLOW,
-			Actions: []*string{
+			Actions: &[]*string{
 				jsii.String("s3vectors:GetVectorBucket"),
 			},
-			Resources: []*string{
+			Resources: &[]*string{
 				vectorBucket.VectorBucketArn,
 			},
-			Principals: []IPrincipal{
+			Principals: &[]IPrincipal{
 				iam.NewAnyPrincipal(),
 			},
 		}),
@@ -519,16 +518,16 @@ You can specify a removal policy for the bucket policy:
 ```go
 vectorBucket := s3vectors.NewVectorBucket(this, jsii.String("MyVectorBucket"))
 policyDoc := iam.NewPolicyDocument(&PolicyDocumentProps{
-	Statements: []PolicyStatement{
+	Statements: &[]PolicyStatement{
 		iam.NewPolicyStatement(&PolicyStatementProps{
 			Effect: iam.Effect_ALLOW,
-			Actions: []*string{
+			Actions: &[]*string{
 				jsii.String("s3vectors:GetVectorBucket"),
 			},
-			Resources: []*string{
+			Resources: &[]*string{
 				vectorBucket.VectorBucketArn,
 			},
-			Principals: []IPrincipal{
+			Principals: &[]IPrincipal{
 				iam.NewAnyPrincipal(),
 			},
 		}),
@@ -547,16 +546,16 @@ Or apply it after creation:
 ```go
 vectorBucket := s3vectors.NewVectorBucket(this, jsii.String("MyVectorBucket"))
 policyDoc := iam.NewPolicyDocument(&PolicyDocumentProps{
-	Statements: []PolicyStatement{
+	Statements: &[]PolicyStatement{
 		iam.NewPolicyStatement(&PolicyStatementProps{
 			Effect: iam.Effect_ALLOW,
-			Actions: []*string{
+			Actions: &[]*string{
 				jsii.String("s3vectors:GetVectorBucket"),
 			},
-			Resources: []*string{
+			Resources: &[]*string{
 				vectorBucket.VectorBucketArn,
 			},
-			Principals: []IPrincipal{
+			Principals: &[]IPrincipal{
 				iam.NewAnyPrincipal(),
 			},
 		}),
@@ -584,13 +583,13 @@ policy := s3vectors.NewVectorBucketPolicy(this, jsii.String("MyBucketPolicy"), &
 policy.Document.AddStatements(
 iam.NewPolicyStatement(&PolicyStatementProps{
 	Effect: iam.Effect_ALLOW,
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3vectors:GetVectorBucket"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		vectorBucket.VectorBucketArn,
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAccountRootPrincipal(),
 	},
 }))
@@ -599,14 +598,14 @@ iam.NewPolicyStatement(&PolicyStatementProps{
 policy.Document.AddStatements(
 iam.NewPolicyStatement(&PolicyStatementProps{
 	Effect: iam.Effect_ALLOW,
-	Actions: []*string{
+	Actions: &[]*string{
 		jsii.String("s3vectors:GetIndex"),
 		jsii.String("s3vectors:QueryVectors"),
 	},
-	Resources: []*string{
+	Resources: &[]*string{
 		fmt.Sprintf("%v/index/*", vectorBucket.*VectorBucketArn),
 	},
-	Principals: []IPrincipal{
+	Principals: &[]IPrincipal{
 		iam.NewAccountRootPrincipal(),
 	},
 }))

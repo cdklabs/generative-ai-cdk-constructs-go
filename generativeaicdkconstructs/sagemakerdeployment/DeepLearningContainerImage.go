@@ -603,6 +603,28 @@ func DeepLearningContainerImage_HUGGINGFACE_PYTORCH_INFERENCE_2_1_0_TRANSFORMERS
 	return returns
 }
 
+func DeepLearningContainerImage_HUGGINGFACE_PYTORCH_INFERENCE_2_11_0_TRANSFORMERS5_22_1_AMZN2023() ContainerImage {
+	_init_.Initialize()
+	var returns ContainerImage
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.DeepLearningContainerImage",
+		"HUGGINGFACE_PYTORCH_INFERENCE_2_11_0_TRANSFORMERS5_22_1_AMZN2023",
+		&returns,
+	)
+	return returns
+}
+
+func DeepLearningContainerImage_HUGGINGFACE_PYTORCH_INFERENCE_2_11_0_TRANSFORMERS5_22_1_CU130_AMZN2023() ContainerImage {
+	_init_.Initialize()
+	var returns ContainerImage
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.DeepLearningContainerImage",
+		"HUGGINGFACE_PYTORCH_INFERENCE_2_11_0_TRANSFORMERS5_22_1_CU130_AMZN2023",
+		&returns,
+	)
+	return returns
+}
+
 func DeepLearningContainerImage_HUGGINGFACE_PYTORCH_INFERENCE_2_3_0_TRANSFORMERS4_46_1_CPU_PY311_UBUNTU22_04() ContainerImage {
 	_init_.Initialize()
 	var returns ContainerImage
@@ -774,6 +796,17 @@ func DeepLearningContainerImage_HUGGINGFACE_PYTORCH_INFERENCE_NEURONX_2_1_2_TRAN
 	_jsii_.StaticGet(
 		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.DeepLearningContainerImage",
 		"HUGGINGFACE_PYTORCH_INFERENCE_NEURONX_2_1_2_TRANSFORMERS4_43_2_NEURONX_PY310_SDK2_20_0_UBUNTU20_04",
+		&returns,
+	)
+	return returns
+}
+
+func DeepLearningContainerImage_HUGGINGFACE_PYTORCH_INFERENCE_NEURONX_2_14_0_TRANSFORMERS5_22_2_NEURONX_PY314_SDK2_33_0_UBUNTU26_04() ContainerImage {
+	_init_.Initialize()
+	var returns ContainerImage
+	_jsii_.StaticGet(
+		"@cdklabs/generative-ai-cdk-constructs.sagemaker_deployment.DeepLearningContainerImage",
+		"HUGGINGFACE_PYTORCH_INFERENCE_NEURONX_2_14_0_TRANSFORMERS5_22_2_NEURONX_PY314_SDK2_33_0_UBUNTU26_04",
 		&returns,
 	)
 	return returns

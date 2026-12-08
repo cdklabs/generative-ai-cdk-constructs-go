@@ -72,11 +72,10 @@ peeredCluster1 := auroraDsql.NewCluster(stack1, jsii.String("TestPeeredCluster1"
 
 // or load existing cluster through the fromAttributes method
 
-// or load existing cluster through the fromAttributes method
 auroraDsql.NewCluster(this, jsii.String("TestCluster"), &ClusterCustomProps{
 	MultiRegionProperties: &MultiRegionProperties{
 		WitnessRegion: jsii.String("us-east-1"),
-		Clusters: []ICluster{
+		Clusters: &[]ICluster{
 			peeredCluster1,
 		},
 	},

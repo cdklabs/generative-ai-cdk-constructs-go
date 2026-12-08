@@ -1,9 +1,9 @@
 module github.com/cdklabs/generative-ai-cdk-constructs-go/generativeaicdkconstructs
 
-go 1.25
+go 1.26
 
 require (
-	github.com/aws/jsii-runtime-go v1.140.0
+	github.com/aws/jsii-runtime-go v1.143.0
 	github.com/aws/aws-cdk-go/awscdk/v2 v2.278.0
 	github.com/cdklabs/cdk-nag-go/cdknag/v2 v2.38.2
 	github.com/aws/constructs-go/constructs/v10 v10.6.0

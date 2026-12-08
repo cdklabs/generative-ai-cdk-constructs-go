@@ -53,7 +53,6 @@ Here is a minimal deployable pattern definition to deploy a real-time Amazon Sag
 ```go
 // Need an existing bucket containing model artifacts that this construct can access
 
-// Need an existing bucket containing model artifacts that this construct can access
 sagemaker_deployment.NewCustomSageMakerEndpoint(this, jsii.String("customModel"), &CustomSageMakerEndpointProps{
 	ModelId: jsii.String("bgeinf2"),
 	InstanceType: sagemaker_deployment.SageMakerInstanceType_ML_INF2_XLARGE(),
@@ -252,7 +251,6 @@ Here is a minimal deployable pattern definition:
 
 ```go
 // Deploy a model supported by HuggingFace LLM Inference Container
-// Deploy a model supported by HuggingFace LLM Inference Container
 sagemaker_deployment.NewHuggingFaceSageMakerEndpoint(this, jsii.String("Mistral"), &HuggingFaceSageMakerEndpointProps{
 	ModelId: jsii.String("mistralai/Mistral-7B-Instruct-v0.1"),
 	InstanceType: sagemaker_deployment.SageMakerInstanceType_ML_G5_2XLARGE(),
@@ -409,7 +407,6 @@ env: {
 Here is a minimal deployable pattern definition:
 
 ```go
-// Deploy a model from SageMaker Foundation Models or SageMaker JumpStart
 // Deploy a model from SageMaker Foundation Models or SageMaker JumpStart
 sagemaker_deployment.NewJumpStartSageMakerEndpoint(this, jsii.String("LLAMA2"), &JumpStartSageMakerEndpointProps{
 	EndpointName: jsii.String("testllamatwo"),
